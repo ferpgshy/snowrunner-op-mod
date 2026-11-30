@@ -44,8 +44,8 @@
 		WheelRepairsCapacity="64000"
 	>
 		<Wheels
-			DefaultRim="rim_3"
-			DefaultTire="chains_all"
+			DefaultRim="rim_1"
+			DefaultTire="chains_1"
 			DefaultWheelType="wheels_TrailerWheel"
 		>
 			<Wheel _template="TrailerWheelRear" RightSide="true" Pos="(-0.61; 0.601; 1.153)" />

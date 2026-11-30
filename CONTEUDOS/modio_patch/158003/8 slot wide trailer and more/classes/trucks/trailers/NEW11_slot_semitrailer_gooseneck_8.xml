@@ -261,7 +261,7 @@
 			UiDesc="11 slot Semi Gooseneck"
 			UiIcon30x30="trailerSemiImg30"
 			UiIcon40x40="trailerSemiImg"
-			UiName="NEW 11 slot Semi Gooseneck"
+			UiName="11 slot Semi Gooseneck (top step last)"
 		/>
 		<RequiredAddon _template="SaddleHigh" />
 		<InstallSocket Offset="(8.719; 1.895; 0)" Type="LargeSemitrailer" ParentFrame="BoneCargo_8_cdt" />

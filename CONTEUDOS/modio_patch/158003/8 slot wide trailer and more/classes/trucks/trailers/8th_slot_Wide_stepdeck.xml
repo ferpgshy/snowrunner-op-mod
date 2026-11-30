@@ -179,7 +179,7 @@
 		</Ignition>
 	</ModelAttachments>
 	<Landmark Mesh="landmarks/semitrailer_stepdeck_plane_lmk" MinScale="1.5" MaxScale="3" />
-	<GameData ExcludedCargoTypes="CargoPlane" Price="0">
+	<GameData Price="0">
 		<WinchSocket Pos="(4.856; 1.497; -1.791)" />
 		<WinchSocket Pos="(4.856; 1.497; 1.791)" />
 		<WinchSocket Pos="(4.856; 1.8; 0.0)" />
@@ -201,7 +201,7 @@
 		<CraneSocket Pos="(-9.406; 2.2; 0.0)" />
 		<CraneSocket Pos="(8.819; 1.84; 0.008)" />
 		<UiDesc
-			UiDesc="CargoPlane is disable use 6 slot or normal 5 slot version to load CargoPlane"
+			UiDesc="CargoPlane might not work, use 6 slot or 5 slot version to load CargoPlane"
 			UiIcon30x30="trailerSemiImg30"
 			UiIcon40x40="trailerSemiImg"
 			UiName="8 slot Wide stepdeck"

@@ -2,9 +2,9 @@
 	<Wheel>
 		<TrailerWheel
 			Location="rear"
-			SuspensionHeight="0.33"
+			SuspensionHeight="-0.055"
 			ConnectedToHandbrake="true"
-			SuspensionStrength="0.01"
+			SuspensionStrength="0.02"
 			Torque="default"
 			SuspensionMin="-0.5"
 		/>
@@ -208,10 +208,10 @@
 		<WinchSocket Pos="(-9.282; 1.316; 0.851)" />
 		<WinchSocket Pos="(8.819; 1.746; 0.008)" ParentFrame="BoneCargo_4_cdt" />
 		<UiDesc
-			UiDesc="NEW 8 slot Wide stepdeck 2"
+			UiDesc="8 slot Wide stepdeck 2 (top step last)"
 			UiIcon30x30="trailersImgStarterEmpty30"
 			UiIcon40x40="trailersImgStarterEmpty40"
-			UiName="NEW 8 slot Wide stepdeck 2"
+			UiName="8 slot Wide stepdeck 2 (top step last)"
 		/>
 		<RequiredAddon _template="SaddleHigh" />
 		<InstallSocket Offset="(8.819; 1.84; 0.008)" Type="LargeSemitrailer" ParentFrame="BoneCargo_4_cdt" />

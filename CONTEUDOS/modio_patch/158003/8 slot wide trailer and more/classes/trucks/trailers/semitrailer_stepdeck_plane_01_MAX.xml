@@ -179,7 +179,7 @@
 		</Ignition>
 	</ModelAttachments>
 	<Landmark Mesh="landmarks/semitrailer_stepdeck_plane_lmk" MinScale="1.5" MaxScale="3" />
-	<GameData IsQuest="false" Price="0">
+	<GameData Price="0">
 		<WinchSocket Pos="(4.856; 1.497; -1.791)" />
 		<WinchSocket Pos="(4.856; 1.497; 1.791)" />
 		<WinchSocket Pos="(4.856; 1.8; 0.0)" />
@@ -211,7 +211,7 @@
 		<AddonSlots
 			InitialOffset="(3.127; 1.845; 0)"
 			OffsetStep="(-2.559; 0; 0)"
-			ParentFrames="BoneCargo_4_cdt, BoneCargo_3_cdt, BoneCargo_2_cdt, BoneCargo_1_cdt"
+			ParentFrames="BoneCargo_4_cdt, BoneCargo_3_cdt, BoneCargo_2_cdt, BoneCargo_1_cdt, BoneCargo_1_cdt"
 			Quantity="5"
 		/>
 	</GameData>

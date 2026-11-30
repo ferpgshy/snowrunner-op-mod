@@ -1,20 +1,55 @@
 ============================================================
-  SNOWRUNNER OP MOD - COMO INSTALAR
+  SNOWRUNNER OP MOD v6.3 - COMO INSTALAR
 ============================================================
 
-Execute INSTALAR.bat como administrador.
-Ele faz tudo automaticamente.
+Execute INSTALAR.bat e responda S (nao precisa ser administrador).
+Ele faz tudo sozinho:
+  - guarda um backup do initial.pak original
+  - gera o initial.pak OP a partir do pak do SEU jogo
+    (funciona em qualquer versao do SnowRunner)
+  - injeta os XMLs OP nos mods do mod.io (precisa do WinRAR)
+  - ativa a atualizacao automatica na opcao de inicializacao do
+    SnowRunner na Steam (se a Steam estiver aberta, ela fecha e
+    abre de novo sozinha por alguns segundos)
 
-OU instale manualmente:
+Depois disso, quando a Steam atualizar o jogo, o OP e refeito
+sozinho antes do jogo abrir. Nao precisa fazer mais nada.
 
-PASSO 1 - initial.pak:
-  Copie 'initial.pak' para:
-  C:\Program Files (x86)\Steam\steamapps\common\SnowRunner\preload\paks\client\
+Se a atualizacao automatica nao puder ser ativada, o instalador
+mostra o texto para colar na Steam em:
+  Biblioteca > SnowRunner (botao direito) > Propriedades >
+  Geral > Opcoes de inicializacao
+ou rode o ATUALIZAR.bat depois de cada atualizacao do jogo.
 
-PASSO 2 - Mods modio (pasta modio_patch):
-  Para cada subpasta em modio_patch/, injete os XMLs no .pak correspondente
-  usando WinRAR: WinRAR a -afzip -o+ -r <pak_path> *
+SE ALGO DER ERRADO:
+  - A Steam diz "Missing executable" ou o jogo nao abre: a pasta
+    %LOCALAPPDATA%\SnowRunnerOPMod foi apagada. Rode o INSTALAR.bat
+    de novo ou apague a opcao de inicializacao do SnowRunner na
+    Steam. Para desinstalar use o RESTAURAR.bat (nao apague essa
+    pasta na mao).
+  - Nao marque o SnowRunner.exe para rodar como administrador.
+  - Outras opcoes de inicializacao vao depois do %command%, sem
+    os caracteres & | < > ^
+  - O jogo abriu sem o OP: o motivo fica em
+    %LOCALAPPDATA%\SnowRunnerOPMod\ultimo_erro.txt (e o historico
+    em atualizador.log). Rode o ATUALIZAR.bat para ver.
 
+DESINSTALAR:
+  RESTAURAR.bat devolve o initial.pak original, desliga a
+  atualizacao automatica e tira o atalho da opcao da Steam.
+  Os mods do mod.io voltam ao original desinscrevendo e
+  reinscrevendo no mod.io.
+
+INSTALACAO MANUAL (so se o INSTALAR.bat nao funcionar):
+  O initial.pak desta pasta foi gerado para o build do jogo
+  indicado em initial.pak.json. Se o seu jogo for desse build,
+  copie o initial.pak para:
+  ...\steamapps\common\SnowRunner\preload\paks\client\
+  Se o seu jogo for de outro build, NAO copie: use o INSTALAR.bat.
+
+  Mods modio (pasta modio_patch): para cada subpasta, injete os
+  XMLs no .pak correspondente usando WinRAR:
+    WinRAR a -afzip -o+ -r <pak_path> *
   IMPORTANTE: Voce precisa estar inscrito nos mesmos mods no mod.io!
 
 ============================================================
@@ -22,7 +57,7 @@ PASSO 2 - Mods modio (pasta modio_patch):
 ============================================================
 
 MOTORES: 7 opcoes (700hp ate 3000hp)
-CAMBIOS: 3 opcoes (4, 5 e 8 marchas), AWD gratis, indestrutivel
+CAMBIOS: 4 opcoes de 8 marchas (45, 49, 52 e 56 km/h), AWD gratis, indestrutivel
 SUSPENSOES: 13 opcoes, de STOCK+ ate DEUS
 GUINCHOS: 100m, forca 20x, funciona sem motor
 PNEUS: DEUS em cada modelo (grip 15, indestrutivel, 2.5x largura)

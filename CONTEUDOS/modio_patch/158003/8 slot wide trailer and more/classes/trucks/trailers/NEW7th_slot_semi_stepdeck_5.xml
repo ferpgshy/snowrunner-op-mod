@@ -221,7 +221,7 @@
 		</Ignition>
 	</ModelAttachments>
 	<Landmark Mesh="landmarks/semitrailer_stepdeck_5_lmk" MinScale="1.2" MaxScale="2.2" />
-	<GameData ExcludedCargoTypes="CargoPlane" Price="0">
+	<GameData Price="0">
 		<WinchSocket Pos="(8.172; 1.421; 0)" />
 		<WinchSocket Pos="(3.768; 0.957; -1.525)" />
 		<WinchSocket Pos="(3.768; 0.957; 1.525)" />
@@ -230,10 +230,10 @@
 		<WinchSocket Pos="(-7.702; 1.5; 0.0)" />
 		<WinchSocket Pos="(3.768; 0.957; 0.0)" />
 		<UiDesc
-			UiDesc="7 slot Semi Stepdeck"
+			UiDesc="7 slot Semi Stepdeck (top step last)"
 			UiIcon30x30="trailerSemiImg30"
 			UiIcon40x40="trailerSemiImg"
-			UiName="NEW 7 slot Semi Stepdeck"
+			UiName="7 slot Semi Stepdeck (top step last)"
 		/>
 		<RequiredAddon _template="SaddleLow" />
 		<InstallSocket Offset="(8.176; 1.52; 0)" Type="Semitrailer" ParentFrame="BoneCargo_5_cdt" />

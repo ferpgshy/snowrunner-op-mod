@@ -273,10 +273,10 @@
 		/>
 
 		<LoadArea Subtype="ScautTrailerLogShort" Type="CargoLogsShort" Min="(-3.492; 1.1; -1.251)" Max="(-2.128; 2.407; 1.251)" ParentFrame="BoneFront_cdt" />
-		<LoadArea Subtype="ScautTrailerLogShort" Type="CargoLogsShort" Min="(0.256; 1.1; -1.251)" Max="(1.621; 2.407; 1.251)" ParentFrame="BoneRear_cd" />
+		<LoadArea Subtype="ScautTrailerLogShort" Type="CargoLogsShort" Min="(0.256; 1.1; -1.251)" Max="(1.621; 2.407; 1.251)" ParentFrame="BoneRear_cdt" />
 		<AddonSlots
 			InitialOffset="(0; 0; 0)"
-			ParentFrames="BoneFront_cdt, BoneRear_cd"
+			ParentFrames="BoneFront_cdt, BoneRear_cdt"
 			Quantity="1"
             AllowedCargo="CargoLogsShort"
 		/>

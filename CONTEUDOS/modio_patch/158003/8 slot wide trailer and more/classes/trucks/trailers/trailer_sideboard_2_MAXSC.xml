@@ -83,7 +83,7 @@
 	</PoweredConstraints>
 	<PhysicsModel Mesh="trucks/trailers/trailer_sideboard_2">
 		<Body ImpactType="Truck" Mass="900" ModelFrame="BoneCargo_1_cdt">
-			<Body Mass="900" ModelFrame="BoneCargo_2_cdt">
+			<Body Mass="900" CenterOfMassOffset="(0; -2.5; 0)" ModelFrame="BoneCargo_2_cdt">
 				<Constraint
 					AxisLocal="(1; 0; 0)"
 					Type="Hinge"
@@ -92,7 +92,7 @@
 				>
 					<Motor Damping="600000" Spring="1000000" Type="Spring" />
 				</Constraint>
-				<Body Mass="400" ModelFrame="BoneFrontCart_cdt">
+				<Body Mass="400" CenterOfMassOffset="(0; -0.1; 0)" ModelFrame="BoneFrontCart_cdt">
 					<Constraint
 						AxisLocal="(0; 1; 0)"
 						Type="Hinge"

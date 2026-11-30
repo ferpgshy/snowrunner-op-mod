@@ -216,10 +216,10 @@
 		<CraneSocket Pos="(1.356; 1.597; -0.606)" />
 		<CraneSocket Pos="(-7.756; 1.561; 0.495)" />
 		<CraneSocket Pos="(-7.756; 1.561; -0.495)" />
-		<LoadArea Subtype="SemitrailerLogShortLs" TrailerLoad="true" Type="CargoLogsShort" Min="(5.202, 2.029, -1.179)" Max="(7.855, 4.437, 1.179)" ParentFrame="BoneFrontPart_cdt" />
-		<LoadArea Subtype="SemitrailerLogShortLs" TrailerLoad="true" Type="CargoLogsShort" Min="(7.6855, 2.029, -1.179)" Max="(10.507, 4.437, 1.179)" ParentFrame="BoneFrontPart_cdt" />
-		<LoadArea Subtype="SemitrailerLogLongLs" TrailerLoad="true" Type="CargoLogsLong" Min="(-8.696, 2.029, -1.179)" Max="(-3, 4.437, 1.179)" ParentFrame="BoneBase_cdt" />
-		<LoadArea Subtype="SemitrailerLogLongLs" TrailerLoad="true" Type="CargoLogsLong" Min="(-1, 2.029, -1.179)" Max="(3.979, 4.437, 1.179)" ParentFrame="BoneBase_cdt" />
+		<LoadArea Subtype="SemitrailerLogShortLsxx" TrailerLoad="true" Type="CargoLogsShort" Min="(5.202, 2.029, -1.179)" Max="(7.855, 4.437, 1.179)" ParentFrame="BoneFrontPart_cdt" />
+		<LoadArea Subtype="SemitrailerLogShortLsxx" TrailerLoad="true" Type="CargoLogsShort" Min="(7.6855, 2.029, -1.179)" Max="(10.507, 4.437, 1.179)" ParentFrame="BoneFrontPart_cdt" />
+		<LoadArea Subtype="SemitrailerLogLongLsxx" TrailerLoad="true" Type="CargoLogsLong" Min="(-8.696, 2.029, -1.179)" Max="(-3, 4.437, 1.179)" ParentFrame="BoneBase_cdt" />
+		<LoadArea Subtype="SemitrailerLogLongLsxx" TrailerLoad="true" Type="CargoLogsLong" Min="(-1, 2.029, -1.179)" Max="(3.979, 4.437, 1.179)" ParentFrame="BoneBase_cdt" />
 		
 		<RequiredAddon _template="SaddleLow" />
 		<InstallSocket Offset="(10.03; 1.385; 0)" Type="Semitrailer" ParentFrame="BoneFrontPart_cdt" />

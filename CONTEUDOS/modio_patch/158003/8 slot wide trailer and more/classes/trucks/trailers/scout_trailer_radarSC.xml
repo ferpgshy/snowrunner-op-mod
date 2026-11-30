@@ -9,6 +9,7 @@
 			ConnectedToHandbrake="true"
 			Location="rear"
 			ParentFrame="BoneRoot_cdt"
+			MeshType="Front"
 		/>
 		<FrontWheel
 			SuspensionDamping=".2"
@@ -19,6 +20,7 @@
 			ConnectedToHandbrake="true"
 			Location="rear"
 			ParentFrame="BoneFrontCart_cdt"
+			MeshType="Front"
 		/>
 	</Wheel>
 	<Flare>

@@ -201,10 +201,10 @@
 		<CraneSocket Pos="(-9.406; 2.2; 0.0)" />
 		<CraneSocket Pos="(8.819; 1.84; 0.008)" />
 		<UiDesc
-			UiDesc="NEW 8 slot Wide stepdeck"
+			UiDesc="8 slot Wide stepdeck (top step last)"
 			UiIcon30x30="trailerSemiImg30"
 			UiIcon40x40="trailerSemiImg"
-			UiName="NEW 8 slot Wide stepdeck"
+			UiName="8 slot Wide stepdeck (top step last)"
 		/>
 		<RequiredAddon _template="SaddleHigh" />
 		<InstallSocket Offset="(8.819; 1.84; 0.008)" Type="LargeSemitrailer" ParentFrame="BoneCargo_4_cdt" />

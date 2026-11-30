@@ -89,7 +89,7 @@
 	</PoweredConstraints>
 	<PhysicsModel Mesh="trucks/trailers/trailer_flatbed_2">
 		<Body
-			CenterOfMassOffset="(-1; 0; 0)"
+			CenterOfMassOffset="(-1; -2.5; 0)"
 			ImpactType="Truck"
 			Mass="1400"
 			ModelFrame="BoneCargo_1_cdt"
@@ -100,7 +100,7 @@
 			<Body _template="Mudguard" ModelFrame="BoneRightMudguard_cdt">
 				<Constraint AxisLocal="(0; 0; 1)" MinLimit="-25" MaxLimit="45" />
 			</Body>
-			<Body Mass="1400" ModelFrame="BoneCargo_2_cdt">
+			<Body Mass="1400" CenterOfMassOffset="(-1; -2.5; 0)" ModelFrame="BoneCargo_2_cdt">
 				<Constraint
 					AxisLocal="(1; 0; 0)"
 					Type="Hinge"

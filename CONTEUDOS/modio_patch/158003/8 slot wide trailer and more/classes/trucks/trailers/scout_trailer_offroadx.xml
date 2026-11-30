@@ -109,8 +109,8 @@
 		WheelRepairsCapacity="64000"
 	>
 		<Wheels
-			DefaultRim="rim_offroad_2"
-			DefaultTire="chains_all"
+			DefaultRim="tatra_t813_rim"
+			DefaultTire="chains_1"
 			DefaultWheelType="wheels_TrailerWheel"
 		>
 			<Wheel _template="TrailerWheel" RightSide="true" Pos="(-0.728; 0.42; 1.5)" />

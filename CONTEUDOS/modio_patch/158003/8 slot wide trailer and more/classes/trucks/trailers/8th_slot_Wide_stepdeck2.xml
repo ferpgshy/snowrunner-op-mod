@@ -2,9 +2,9 @@
 	<Wheel>
 		<TrailerWheel
 			Location="rear"
-			SuspensionHeight="0.33"
+			SuspensionHeight="-0.055"
 			ConnectedToHandbrake="true"
-			SuspensionStrength="0.01"
+			SuspensionStrength="0.02"
 			Torque="default"
 			SuspensionMin="-0.5"
 		/>
@@ -193,7 +193,7 @@
 		</Ignition>
 	</ModelAttachments>
 	<Landmark Mesh="landmarks/semitrailer_flatbed_12_lmk" MinScale="1.5" MaxScale="3" />
-	<GameData ExcludedCargoTypes="CargoPlane" Price="0">
+	<GameData Price="0">
 		<WinchSocket Pos="(7.047; 2.194; -1.864)" />
 		<WinchSocket Pos="(7.047; 2.194; 1.875)" />
 		<WinchSocket Pos="(4.067; 1.744; -1.874)" />
@@ -208,7 +208,7 @@
 		<WinchSocket Pos="(-9.282; 1.316; 0.851)" />
 		<WinchSocket Pos="(8.819; 1.746; 0.008)" ParentFrame="BoneCargo_4_cdt" />
 		<UiDesc
-			UiDesc="CargoPlane is disable use 6 slot or normal 5 slot version to load CargoPlane"
+			UiDesc="CargoPlane might not work, use 6 slot or 5 slot version to load CargoPlane"
 			UiIcon30x30="trailersImgStarterEmpty30"
 			UiIcon40x40="trailersImgStarterEmpty40"
 			UiName="8 slot Wide stepdeck 2"
