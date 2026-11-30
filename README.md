@@ -14,7 +14,7 @@ Pronto. O instalador também ativa a atualização automática: ele coloca na op
 
 ## Quando o jogo atualizar
 
-Nada a fazer. Ao abrir o jogo pela Steam, o atualizador vê que o `initial.pak` mudou, gera o OP para a versão nova e só então abre o SnowRunner. Quando não há nada a fazer, isso leva cerca de 1 segundo.
+Nada a fazer. Ao abrir o jogo pela Steam, o atualizador vê que o `initial.pak` mudou, gera o OP para a versão nova e só então abre o SnowRunner. Quando não há nada a fazer, isso leva cerca de 1 segundo. Uma janela do cmd aparece por um instante e fecha sozinha quando o jogo abre.
 
 Se a atualização automática não puder ser ativada (por exemplo, Steam instalada num lugar que o instalador não achou), o instalador mostra o texto para colar em **Biblioteca > SnowRunner (botão direito) > Propriedades > Geral > Opções de inicialização**, e o **ATUALIZAR.bat** faz o mesmo serviço à mão.
 

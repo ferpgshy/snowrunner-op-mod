@@ -1,5 +1,5 @@
 ﻿{
-    "Versao":  "6.3",
+    "Versao":  "6.3.1",
     "BuildId":  "26218478",
     "VanillaSha256":  "07F98EEC2D802B04BA5917F6B275C4DE95FFF2C4FCE01BB8CFDD1C1770DBA7A6",
     "Sha256":  "D50713EEEB37E4FADE341373997DE2A035F18365F58155577E47B0C72C56C22F",
@@ -14,5 +14,5 @@
                       "wheels":  164,
                       "winches":  3
                   },
-    "GeradoEm":  "2026-11-29T21:31:43"
+    "GeradoEm":  "2026-11-29T21:52:36"
 }

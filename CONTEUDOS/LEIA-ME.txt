@@ -1,5 +1,5 @@
 ============================================================
-  SNOWRUNNER OP MOD v6.3 - COMO INSTALAR
+  SNOWRUNNER OP MOD v6.3.1 - COMO INSTALAR
 ============================================================
 
 Execute INSTALAR.bat e responda S (nao precisa ser administrador).

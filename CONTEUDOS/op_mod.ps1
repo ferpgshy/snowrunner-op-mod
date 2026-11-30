@@ -1,5 +1,5 @@
 <#
-SnowRunner OP Mod - gerador e atualizador automatico do initial.pak (v6.3)
+SnowRunner OP Mod - gerador e atualizador automatico do initial.pak (v6.3.1)
 
 O initial.pak OP e gerado a partir do initial.pak original do PROPRIO jogo
 instalado. Por isso funciona em qualquer versao do SnowRunner: quando a Steam
@@ -39,9 +39,11 @@ param(
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version 2
 
-$VERSAO = '6.3'
+$VERSAO = '6.3.1'
 $APPID = '1465360'
 if (-not $Dados) { $Dados = Join-Path $env:LOCALAPPDATA 'SnowRunnerOPMod' }
+# tira o "\." do fim (o iniciar.cmd passa "%~dp0."), para os caminhos dos backups serem sempre iguais
+try { $Dados = [System.IO.Path]::GetFullPath($ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Dados)).TrimEnd('\') } catch { }
 $ARQ_ESTADO = Join-Path $Dados 'estado.json'
 $PASTA_BACKUP = Join-Path $Dados 'backup'
 $ARQ_LOG = Join-Path $Dados 'atualizador.log'
@@ -1571,10 +1573,11 @@ function Save-BackupVanilla([string]$origem, [string]$bid, [string]$sha) {
     if ($item.IsReadOnly) { $item.IsReadOnly = $false }
     $item.LastWriteTime = Get-Date
     # mantem 3 backups: nunca apaga o atual nem o que o estado aponta
-    $protegidos = @($destino, (Get-Campo (Get-Estado) 'Backup')) | Where-Object { $_ }
+    # (caminhos normalizados: um estado antigo pode ter guardado o mesmo arquivo com "\.\" no meio)
+    $protegidos = @(@($destino, (Get-Campo (Get-Estado) 'Backup')) | Where-Object { $_ } | ForEach-Object { [System.IO.Path]::GetFullPath($_) })
     $todos = @(Get-BackupsVanilla 'initial_vanilla_*.pak')
-    $outros = @($todos | Where-Object { $protegidos -notcontains $_.FullName })
-    $vagas = 3 - @($todos | Where-Object { $protegidos -contains $_.FullName }).Count
+    $outros = @($todos | Where-Object { $protegidos -notcontains [System.IO.Path]::GetFullPath($_.FullName) })
+    $vagas = 3 - @($todos | Where-Object { $protegidos -contains [System.IO.Path]::GetFullPath($_.FullName) }).Count
     if ($vagas -lt 0) { $vagas = 0 }
     if ($outros.Count -gt $vagas) { $outros | Select-Object -Skip $vagas | ForEach-Object { Remove-Item -LiteralPath $_.FullName -Force } }
     return $destino
@@ -1594,7 +1597,8 @@ function Find-VanillaValido([string]$bid) {
         foreach ($b in Get-BackupsVanilla ('initial_vanilla_' + $bid + '_*.pak')) { $cands.Add($b.FullName) }
     }
     $vistos = @{}
-    foreach ($c in $cands) {
+    foreach ($cand in $cands) {
+        $c = [System.IO.Path]::GetFullPath($cand)
         if ($vistos.ContainsKey($c) -or -not (Test-Path -LiteralPath $c)) { continue }
         $vistos[$c] = $true
         $sha = Get-Sha256 $c
@@ -1844,8 +1848,10 @@ function Install-Automatico {
         'rem SnowRunner OP Mod: refaz o initial.pak OP se a Steam atualizou o jogo e depois abre o jogo.',
         'rem A opcao de inicializacao do SnowRunner na Steam aponta para este arquivo: nao apague esta pasta.',
         '"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -ExecutionPolicy Bypass -WindowStyle Minimized -File "%~dp0op_mod.ps1" -Modo Auto -Silencioso -Dados "%~dp0." -Exe "%~1"',
-        '%*',
-        'exit /b %ERRORLEVEL%'
+        'rem abre o jogo e fecha esta janela; a Steam continua acompanhando o processo do jogo',
+        'if "%~1"=="" exit /b 0',
+        'start "" %*',
+        'exit /b 0'
     )
     Set-Content -LiteralPath $cmd -Value $conteudo -Encoding ASCII
     $r = 'erro'
